@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42178719": {
-      "title": "Arthroscopy for Femoroacetabular Impingement in Tonnis Grade 2 Arthritic Hips Results in Similar Clinical and Radiographic Outcomes but Lower Survivorship Than Tonnis Grades 0 and 1: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-05-25T12:03:26.018337"
-    },
     "42201556": {
       "title": "Comparative analysis of the improvement in shoulder rotation in complex shoulder fractures treated by reverse shoulder arthroplasty compared to open reduction and internal fixation: a systematic review and meta-analysis.",
       "reported_at": "2026-05-30T08:01:51.374511"
@@ -1187,6 +1183,10 @@
     "43032979": {
       "title": "Systematic Review Reveals Greater Overconstraint in Historic Compared With Recent Biomechanical Studies of Lateral Extra-articular Tenodesis Augmentation of Anterior Cruciate Ligament Reconstruction.",
       "reported_at": "2026-11-21T03:03:18.747529"
+    },
+    "43043496": {
+      "title": "Robot-assisted total hip arthroplasty for Crowe type II or higher hip dysplasia.",
+      "reported_at": "2026-11-22T01:59:24.296595"
     }
   }
 }
