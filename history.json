@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42219887": {
-      "title": "Editorial Commentary: Older or Tobacco-Using Patients Warrant Discussion of Proximal Femur Fracture After Hip Arthroscopy.",
-      "reported_at": "2026-06-01T19:16:16.678102"
-    },
-    "42220230": {
-      "title": "Long-Term Outcomes of Hip Arthroscopy in Workers' Compensation Patients Compared to Non-Workers' Compensation Patients: A Propensity-Matched Study at Minimum 10-Year Follow-up.",
-      "reported_at": "2026-06-01T19:16:16.678102"
-    },
-    "42212758": {
-      "title": "Clinical Outcomes and Return to Sport After Hip Arthroscopy in Ice Hockey Players: Minimum 2-Year Results With Mid- and Long-term Subanalysis.",
-      "reported_at": "2026-06-01T19:16:16.678102"
-    },
-    "42077177": {
-      "title": "Return to Sport in Professional Athletes With Borderline Hip Dysplasia After Hip Arthroscopy for Femoroacetabular Impingement.",
-      "reported_at": "2026-06-01T19:16:16.678102"
-    },
-    "42219868": {
-      "title": "Increased Risk of Proximal Femur Fracture Following Hip Arthroscopy With Increased Age and Tobacco Use.",
-      "reported_at": "2026-06-01T19:16:16.678102"
-    },
     "42224020": {
       "title": "Prevalence of Cam and Pincer Morphology in the Young Athlete's Hip: A Systematic Review With Meta-Analysis.",
       "reported_at": "2026-06-02T12:31:21.839888"
@@ -1183,6 +1163,10 @@
     "43070991": {
       "title": "Effect of GLP-1 Receptor Agonist Therapy on Spinal Fusion Outcomes: A Systematic Review and Meta-Analysis.",
       "reported_at": "2026-11-28T03:48:52.353851"
+    },
+    "43085301": {
+      "title": "Men and Women With Borderline Hip Dysplasia Achieve Similar Outcomes and Survivorship After Hip Arthroscopy: A Propensity-Matched Study at a Minimum 5-Year Follow-Up.",
+      "reported_at": "2026-11-29T02:55:15.069915"
     }
   }
 }
