@@ -1,13 +1,5 @@
 {
   "reported_pmids": {
-    "41607261": {
-      "title": "Comparative Outcomes of Autograft and Allograft in Hip Labral Reconstruction: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-03T15:56:29.256864"
-    },
-    "42221204": {
-      "title": "Biomechanical Comparison of Native Acetabular Labrum, Fresh-Frozen Meniscus, and Fresh-Frozen Anterior Tibialis Tendon for Labral Reconstruction.",
-      "reported_at": "2026-06-03T15:56:29.256864"
-    },
     "41560581": {
       "title": "Lateral Extra-articular Tenodesis With Anterior Cruciate Ligament Reconstruction in Pediatric and Skeletally Immature Patients: A Systematic Review and Meta-analysis.",
       "reported_at": "2026-06-06T08:08:32.809683"
@@ -1167,6 +1159,18 @@
     "43085421": {
       "title": "Editorial Commentary: Hip Arthroscopy Adhesion Prophylaxis-To Medicate or Not to Medicate?",
       "reported_at": "2026-11-30T03:15:22.268850"
+    },
+    "43109321": {
+      "title": "Editorial Commentary: Relative Labral Size on Magnetic Resonance Imaging Can Help Inform Preoperative Planning for Hip Femoroacetabular Impingement Surgery.",
+      "reported_at": "2026-12-01T10:31:24.083963"
+    },
+    "43109214": {
+      "title": "Relative Diminutive Labrum Is Associated With Inferior Clinical Outcomes in Patients With Femoroacetabular Impingement Syndrome.",
+      "reported_at": "2026-12-01T10:31:24.083963"
+    },
+    "42627105": {
+      "title": "The capsular closure debate: Is hip stability phenotype the missing variable?",
+      "reported_at": "2026-12-01T10:31:24.083963"
     }
   }
 }
