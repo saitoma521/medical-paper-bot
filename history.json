@@ -1,33 +1,5 @@
 {
   "reported_pmids": {
-    "41560581": {
-      "title": "Lateral Extra-articular Tenodesis With Anterior Cruciate Ligament Reconstruction in Pediatric and Skeletally Immature Patients: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-06T08:08:32.809683"
-    },
-    "41731320": {
-      "title": "Risk Factors for Shoulder Stiffness After Rotator Cuff Repair: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-06T08:08:32.809683"
-    },
-    "41572915": {
-      "title": "Return to Sport After Revision Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-06T08:08:32.809683"
-    },
-    "41572920": {
-      "title": "Clinical Outcomes and Complications After Sternoclavicular Joint Reconstruction for Chronic Instability: A Systematic Review.",
-      "reported_at": "2026-06-06T08:08:32.809683"
-    },
-    "42216683": {
-      "title": "Return to Sport After Surgical Treatment of Capitellar Osteochondritis Dissecans Lesions in Baseball Players: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-06T08:08:32.809683"
-    },
-    "42233595": {
-      "title": "Substantial blood loss and transfusion burden after periacetabular osteotomy: Benchmark estimates from a systematic review and meta-analysis.",
-      "reported_at": "2026-06-07T09:52:39.385807"
-    },
-    "42237855": {
-      "title": "Short-Term Outcomes Following Periportal Versus Interportal Capsulotomy With Closure in Nondysplastic Women Undergoing Hip Arthroscopy for Femoroacetabular Impingement.",
-      "reported_at": "2026-06-07T09:52:39.385807"
-    },
     "42237869": {
       "title": "Primary Arthroscopic Labral Repair in Acetabular Overcoverage: PROMs and Arthroplasty Rates at Midterm Follow-up.",
       "reported_at": "2026-06-08T13:56:20.773480"
@@ -1171,6 +1143,26 @@
     "42627105": {
       "title": "The capsular closure debate: Is hip stability phenotype the missing variable?",
       "reported_at": "2026-12-01T10:31:24.083963"
+    },
+    "42159185": {
+      "title": "Lateral robotic-assisted unicompartmental knee arthroplasty shows excellent early to mid-term survivorship, satisfaction and joint-specific outcome: A systematic review and meta-analysis.",
+      "reported_at": "2026-12-05T03:29:14.008089"
+    },
+    "41235441": {
+      "title": "All-inside anterior cruciate ligament reconstruction exhibited superior functional outcomes but increased knee laxity to the traditional technique in mid-to-long term: A systematic review and meta-analysis.",
+      "reported_at": "2026-12-05T03:29:14.008089"
+    },
+    "41614388": {
+      "title": "Robotic arm-assisted patellofemoral joint arthroplasty achieves good short-term survival and functional outcomes: A systematic review and meta-analysis.",
+      "reported_at": "2026-12-05T03:29:14.008089"
+    },
+    "42053088": {
+      "title": "Effect of Tendon Gap Distance on Clinical Outcomes Following Nonsurgical Management of Acute Achilles Tendon Rupture: A Systematic Review and Meta-Analysis.",
+      "reported_at": "2026-12-05T03:29:14.008089"
+    },
+    "43127134": {
+      "title": "Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "reported_at": "2026-12-05T03:29:14.008089"
     }
   }
 }
