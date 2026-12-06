@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42237869": {
-      "title": "Primary Arthroscopic Labral Repair in Acetabular Overcoverage: PROMs and Arthroplasty Rates at Midterm Follow-up.",
-      "reported_at": "2026-06-08T13:56:20.773480"
-    },
-    "42240034": {
-      "title": "Serial Magnetic Resonance Imaging Analysis Reveals Acetabular Labral Volume Decreases After Labral Reconstruction and Returns to Native Size.",
-      "reported_at": "2026-06-08T13:56:20.773480"
-    },
-    "41973826": {
-      "title": "Survivorship of Femoroacetabular Impingement Surgery at Mean 10-Year Follow-up: A Prospective, Multicenter Cohort Study.",
-      "reported_at": "2026-06-08T13:56:20.773480"
-    },
     "42248213": {
       "title": "Preoperative Shoulder Stiffness Was Accompanied by Distinct Supraspinatus Tendon Inflammatory Signatures but Not Inferior Long-term Outcomes After Rotator Cuff Repair.",
       "reported_at": "2026-06-10T11:49:18.544089"
@@ -1163,6 +1151,10 @@
     "43127134": {
       "title": "Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
       "reported_at": "2026-12-05T03:29:14.008089"
+    },
+    "43123661": {
+      "title": "Improved 2-Year Outcome After Acetabular Labral Reconstruction Using All-Suture Knotless Anchors Comparable With a Propensity-Matched Benchmark Primary Labral Repair Control Group.",
+      "reported_at": "2026-12-06T03:05:30.426710"
     }
   }
 }
