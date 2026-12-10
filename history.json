@@ -1,37 +1,5 @@
 {
   "reported_pmids": {
-    "42248213": {
-      "title": "Preoperative Shoulder Stiffness Was Accompanied by Distinct Supraspinatus Tendon Inflammatory Signatures but Not Inferior Long-term Outcomes After Rotator Cuff Repair.",
-      "reported_at": "2026-06-10T11:49:18.544089"
-    },
-    "42240057": {
-      "title": "Editorial Commentary: Magnetic Resonance Imaging Analysis of Labral Volume Can Indicate the Need for Labral Reconstruction and Subsequently Predict the Success of the Procedure.",
-      "reported_at": "2026-06-10T11:49:18.544089"
-    },
-    "42281221": {
-      "title": "Partial Tenotomy and Reattachment for Chronic Proximal Hamstring Tendinopathy: Functional Outcomes, Return to Sport, and Patient Satisfaction.",
-      "reported_at": "2026-06-12T11:55:55.160229"
-    },
-    "42252835": {
-      "title": "Are There Sex Disparities in Return to Sport After Anterior Cruciate Ligament Reconstruction? A Systematic Review and Exploratory Meta-analysis.",
-      "reported_at": "2026-06-13T09:48:03.232151"
-    },
-    "42283061": {
-      "title": "High Rates of Return to Sport After Surgical Stabilization for Anterior Shoulder Instability in Athletes: A Systematic Review and Meta-analysis.",
-      "reported_at": "2026-06-13T09:48:03.232151"
-    },
-    "42128596": {
-      "title": "A decade of concussion in rugby: a 2014-2024 systematic review and meta-analysis update.",
-      "reported_at": "2026-06-13T09:48:03.232151"
-    },
-    "42257401": {
-      "title": "Return to Play After Hook of Hamate Excision in Baseball Players: A Systematic Review.",
-      "reported_at": "2026-06-13T09:48:03.232151"
-    },
-    "42275670": {
-      "title": "Is Neighborhood Socioeconomic Deprivation Associated With Outcomes Following Primary THA and TKA? A Systematic Review Utilizing the Area Deprivation Index.",
-      "reported_at": "2026-06-13T09:48:03.232151"
-    },
     "42267387": {
       "title": "The Effect of Preoperative Symptom Duration on 10-Year Outcomes After Hip Arthroscopy for Femoroacetabular Impingement Syndrome: A Matched Analysis.",
       "reported_at": "2026-06-15T17:34:44.054263"
@@ -1167,6 +1135,10 @@
     "43114027": {
       "title": "Age, Job Physical Demand Level, and Time to Surgery Are Predictors of Success After Hip Arthroscopy in Workers' Compensation Patients.",
       "reported_at": "2026-12-07T03:10:06.229657"
+    },
+    "43158025": {
+      "title": "Individual clinical examination tests for anterior hip and groin pain are sensitive but poorly specific. A scoping review of reliability and diagnostic accuracy studies.",
+      "reported_at": "2026-12-10T10:15:23.900884"
     }
   }
 }
